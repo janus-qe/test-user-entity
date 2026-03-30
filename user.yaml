@@ -9,6 +9,7 @@ metadata:
     backstage.io/edit-url: https://github.com/rhdh-qe-2
     backstage.io/source-location: url:https://github.com/
     github.com/user-login: rhdh-qe-2
+    github.com/user-id: U_kgDOCozRPA
   name: rhdh-qe-2
 spec:
   profile:
